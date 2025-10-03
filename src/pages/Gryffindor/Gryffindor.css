@@ -39,8 +39,9 @@
   overflow: hidden;
   margin: 0 2px;
 }
-/* making it crack */
-.letter::before,
+/* making it crack upper half and lower half */
+
+.letter::before, 
 .letter::after {
   content: attr(data-letter);
   position: absolute;
@@ -48,13 +49,15 @@
   width: 100%;
   transition: transform 0.3s ease;
 }
-/* top half */
+/* top half */ 
 .letter::before {
   top: 0;
   height: 50%;
   overflow: hidden;
   transform-origin: bottom;
 }
+
+
 
 /* Crack effect on hover */
 .magicc-text:hover .letter::before {
